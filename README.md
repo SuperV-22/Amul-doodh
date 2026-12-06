@@ -5,4 +5,4 @@ Amul Milk - Concept Redesign (16:9 desktop)
 3. Click anywhere for the next section
 
 Concept redesign, not affiliated with Amul.
-Made by @devbymansi
+Made by @SuperV
